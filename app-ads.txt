@@ -1,0 +1,2 @@
+# app-ads.txt for Pogo Arena (Sappy Creations)
+# Paste the lines AppLovin gives you here (MAX dashboard > Account > app-ads.txt), one per line.
