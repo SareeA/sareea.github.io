@@ -5,7 +5,7 @@ https://sareea.github.io/ (a user site, so `app-ads.txt` sits at the root, where
 
 ## Before publishing
 
-1. Replace every `SUPPORT-EMAIL` (in `privacy.html` and `support.html`) with the address players should write to.
+1. Create `support@sappycreations.com` (an alias of the Zoho mailbox) so player and AppLovin mail arrives; the pages already use it.
 2. Have the privacy policy checked: it was drafted from the game's code on 2026-11-28 and is not legal advice.
 
 ## Publish
