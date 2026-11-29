@@ -5,46 +5,75 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pogo Arena</title>
   <meta name="description" content="Pogo Arena: a four-player pogo party game for phones by Sappy Creations. Bounce, paint the board and bank your squares.">
+  <meta name="theme-color" content="#101833">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Lilita+One&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="wrap">
     <header class="site">
-      <a class="brand" href="./">Pogo <span>Arena</span></a>
-      <nav>
+      <a class="brand" href="./">Pogo Arena</a>
+      <nav aria-label="Site">
         <a href="./" aria-current="page">Home</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
       </nav>
     </header>
 
-    <section class="hero">
-      <h1>Pogo <span>Arena</span></h1>
-      <p class="lead">Four riders, one board, ninety seconds. Bounce non-stop, paint every square you land on, and bank them before your rivals steal them.</p>
-      <span class="badge">Coming soon to Google Play and the App Store</span>
-      <div class="shot"><img src="img/gameplay.jpg" alt="A Pogo Arena match in the Laser Leap arena: four riders on a glowing neon grid with laser turrets along the sides" width="1280" height="720"></div>
-    </section>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Pogo Arena</h1>
+          <p class="lead">Four riders, one board, ninety seconds. Every bounce paints a square. Bank them before someone paints over your trail.</p>
+          <p class="status">Coming soon to Google Play and the App Store</p>
+        </div>
+        <div class="board-wrap" aria-hidden="true">
+          <div class="board">
+        <span class="r" style="--d:3"></span><span class="r" style="--d:4"></span><span class="r" style="--d:5"></span><span></span><span class="b" style="--d:0"></span><span class="b" style="--d:1"></span>
+        <span class="r" style="--d:2"></span><span></span><span></span><span></span><span></span><span class="b" style="--d:2"></span>
+        <span class="r" style="--d:1"></span><span class="r" style="--d:0"></span><span></span><span class="o" style="--d:0"></span><span></span><span class="b" style="--d:3"></span>
+        <span></span><span></span><span></span><span class="o" style="--d:1"></span><span class="o" style="--d:2"></span><span class="b" style="--d:4"></span>
+        <span class="g" style="--d:0"></span><span></span><span></span><span></span><span class="o" style="--d:3"></span><span></span>
+        <span class="g" style="--d:1"></span><span class="g" style="--d:2"></span><span class="g" style="--d:3"></span><span></span><span class="o" style="--d:4"></span><span></span>
+          </div>
+        </div>
+      </section>
 
-    <h2>Five arenas</h2>
-    <div class="arenas">
-      <figure><img src="img/pogo-circuit.webp" alt="Pogo Circuit arena card" width="360" height="360" loading="lazy"><figcaption>Pogo Circuit</figcaption></figure>
-      <figure><img src="img/neon-bounce.webp" alt="Neon Bounce arena card" width="360" height="360" loading="lazy"><figcaption>Neon Bounce</figcaption></figure>
-      <figure><img src="img/pogo-blast.webp" alt="Pogo Blast arena card" width="360" height="360" loading="lazy"><figcaption>Pogo Blast</figcaption></figure>
-      <figure><img src="img/locked-and-loaded.webp" alt="Locked and Loaded arena card" width="360" height="360" loading="lazy"><figcaption>Locked and Loaded</figcaption></figure>
-      <figure><img src="img/laser-leap.webp" alt="Laser Leap arena card" width="360" height="360" loading="lazy"><figcaption>Laser Leap</figcaption></figure>
-    </div>
+      <figure class="shot">
+        <img src="img/gameplay.jpg" alt="A Pogo Arena match in the Laser Leap arena: four riders on a glowing neon grid with laser turrets along the sides" width="1280" height="720">
+      </figure>
+      <div class="hazard"></div>
 
-    <h2>How it plays</h2>
-    <div class="features">
-      <div class="card"><h3>Paint and bank</h3><p>Every landing paints a square. Squares only score once you bank them, so grab a crate before someone steals your trail.</p></div>
-      <div class="card"><h3>Power-ups</h3><p>Rockets, freeze, shields, ghosting and more. Two charges each, so pick your moment.</p></div>
-      <div class="card"><h3>60 characters</h3><p>Collect cards to unlock riders with their own speed, attack and defence.</p></div>
-    </div>
+      <section class="block">
+        <h2>How a match works</h2>
+        <ol class="steps">
+          <li><h3>Bounce to paint</h3><p>Your rider never stops bouncing. Every square you land on turns your colour.</p></li>
+          <li><h3>Bank your trail</h3><p>Painted squares only score once you bank them. Grab a hologram crate before a rival paints over them.</p></li>
+          <li><h3>Most squares wins</h3><p>When the clock runs out, the rider with the most banked squares takes the match.</p></li>
+        </ol>
+        <p class="extras"><strong>Power-ups</strong> drop onto the board: rockets, freeze, shields, ghosting and more, two charges each. <strong>Sixty riders</strong> to collect, each with their own speed, attack and defence.</p>
+      </section>
 
-    <footer class="site">
-      <p>&copy; 2026 Sappy Creations</p>
-      <p><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></p>
-    </footer>
+      <section class="block">
+        <h2>Five arenas</h2>
+        <ul class="arenas">
+          <li><img src="img/pogo-circuit.webp" alt="Pogo Circuit" width="360" height="360" loading="lazy"></li>
+          <li><img src="img/neon-bounce.webp" alt="Neon Bounce" width="360" height="360" loading="lazy"></li>
+          <li><img src="img/pogo-blast.webp" alt="Pogo Blast" width="360" height="360" loading="lazy"></li>
+          <li><img src="img/locked-and-loaded.webp" alt="Locked and Loaded" width="360" height="360" loading="lazy"></li>
+          <li><img src="img/laser-leap.webp" alt="Laser Leap" width="360" height="360" loading="lazy"></li>
+        </ul>
+      </section>
+    </main>
   </div>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>&copy; 2026 Sappy Creations</p>
+      <p><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:support@sappycreations.com">support@sappycreations.com</a></p>
+    </div>
+  </footer>
 </body>
 </html>
