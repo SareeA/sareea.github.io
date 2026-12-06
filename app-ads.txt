@@ -1,2 +1,4 @@
 # app-ads.txt for Pogo Arena (Sappy Creations)
-# Paste the lines AppLovin gives you here (MAX dashboard > Account > app-ads.txt), one per line.
+# Paste the lines Unity LevelPlay gives you (LevelPlay dashboard > app-ads.txt), plus the AdMob line
+# (google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0 with your publisher id), one per line.
+# Add AppLovin's lines too if the game switches back to AppLovin MAX.

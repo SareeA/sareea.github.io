@@ -5,7 +5,7 @@ https://sareea.github.io/ (a user site, so `app-ads.txt` sits at the root, where
 
 ## Before publishing
 
-1. Create `support@sappycreations.com` (an alias of the Zoho mailbox) so player and AppLovin mail arrives; the pages already use it.
+1. Create `support@sappycreations.com` (an alias of the Zoho mailbox) so player and ad-network mail arrives; the pages already use it.
 2. Have the privacy policy checked: it was drafted from the game's code on 2026-11-28 and is not legal advice.
 
 ## Publish
@@ -17,7 +17,7 @@ https://sareea.github.io/ (a user site, so `app-ads.txt` sits at the root, where
 
 ## After publishing
 
-- AppLovin sign-up: website `https://sareea.github.io/`.
-- Paste AppLovin's app-ads.txt lines into `app-ads.txt` and push.
+- LevelPlay and AdMob sign-up: website `https://sareea.github.io/` (AppLovin MAX was the plan until 2026-12-06; it may come back).
+- Paste LevelPlay's app-ads.txt lines and the AdMob publisher line into `app-ads.txt` and push.
 - The game's Settings buttons: `SettingsView.PrivacyUrl` = `https://sareea.github.io/privacy.html`, `SupportUrl` = `https://sareea.github.io/support.html`.
 - Store listings: privacy policy URL `https://sareea.github.io/privacy.html`; developer website `https://sareea.github.io/` (the one ad networks check for app-ads.txt).
