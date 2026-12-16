@@ -25,7 +25,7 @@
 
     <main class="doc">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 6 December 2026</p>
+      <p class="updated">Last updated: 17 December 2026</p>
 
       <p>This policy explains what information the Pogo Arena game ("the game") uses, why, and the choices you have. Pogo Arena is made by Sappy Creations ("we", "us"). If you have any questions, contact us at <a href="mailto:support@sappycreations.com">support@sappycreations.com</a>.</p>
 
@@ -33,17 +33,17 @@
       <h2>The short version</h2>
       <ul>
         <li>The game has no sign-up: we never ask for your name, email address or phone number.</li>
-        <li>Your game progress and the birth year you enter are saved <strong>on your device</strong>.</li>
+        <li>Your game progress is saved <strong>on your device</strong>, and your coin and gem balances are also kept on our server so they can be checked and restored.</li>
         <li>When you buy something, the game checks the purchase with our server so it can't be faked or used twice.</li>
         <li>Rewarded video ads are shown through <strong>Unity LevelPlay</strong> (with ad networks such as Google AdMob and Unity Ads), only when you choose to watch one. In the EEA, the UK and Switzerland we ask for your consent first. You can turn off personalised ads in the game's Settings (<em>Custom Ads</em>).</li>
-        <li>The game does not use analytics or tracking of its own.</li>
+        <li>The game sends gameplay statistics and crash reports, linked only to a random ID, to <strong>Google Firebase</strong> so we can fix problems and improve the game. In the EEA, the UK and Switzerland this happens only if you agree.</li>
       </ul>
       </section>
 
-      <h2>1. Information stored on your device</h2>
+      <h2>1. Your game data</h2>
       <ul>
-        <li><strong>Game progress:</strong> coins, gems, cards, characters, power-up levels, quests, rewards, your settings and similar game data. It stays on your device and is removed when you uninstall the game.</li>
-        <li><strong>Birth year:</strong> the game asks for your birth year (or you can choose not to say) the first time you play. It is stored on your device and is not sent to us.</li>
+        <li><strong>Game progress:</strong> coins, gems, cards, characters, power-up levels, quests, rewards, your settings and similar game data. It is saved on your device and removed when you uninstall the game.</li>
+        <li><strong>Coin and gem balances:</strong> kept on our server function on Unity Gaming Services, linked to your random player ID (see section 2), so purchases and rewards can be checked and your balance restored.</li>
       </ul>
 
       <h2>2. Purchases</h2>
@@ -68,34 +68,46 @@
       <p>On iPhone, the advertising identifier can only be used if you allow it through Apple's tracking prompt, and you can change that at any time in Settings &gt; Privacy &amp; Security &gt; Tracking. On Android you can reset or delete your advertising ID in your device's settings.</p>
       <p>For details of how these partners handle data, see the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Game Player and App User Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from apps that use its services</a>.</p>
 
-      <h2>4. Who we share information with</h2>
+      <h2 id="analytics">4. Game analytics and crash reports</h2>
+      <p>To find out which parts of the game work, where players get stuck, and why the game crashes, the game uses <strong>Google Analytics for Firebase</strong> and <strong>Firebase Crashlytics</strong>. In the EEA, the UK and Switzerland they stay off unless you agree in the consent message described above, and they are switched off again if you withdraw that consent. Elsewhere they are on; to ask us to stop, or to delete what was collected, email us (section 7).</p>
+      <p>When on, they collect:</p>
+      <ul>
+        <li>a random app instance ID created by Firebase (not your name, email or advertising ID);</li>
+        <li>what happens in the game, such as tutorial steps, matches played and their results, power-ups used, ads offered and watched, and purchases made;</li>
+        <li>device and app information (model, operating system, language, app version, network type) and your rough location (country) from your IP address;</li>
+        <li>crash reports: what the game was doing when it crashed, and the device's state.</li>
+      </ul>
+      <p>Firebase does not collect your advertising ID, and we do not use Firebase for advertising. We keep analytics data for 14 months, and a copy of it is stored in Google BigQuery for our own analysis.</p>
+
+      <h2>5. Who we share information with</h2>
       <div class="table-scroll">
         <table>
           <tr><th>Service</th><th>What for</th><th>Their policy</th></tr>
           <tr><td>Apple and Google</td><td>Payments and receipts</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a></td></tr>
           <tr><td>Unity Technologies (Unity Gaming Services)</td><td>Anonymous sign-in and the purchase check</td><td><a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity</a></td></tr>
           <tr><td>Unity Technologies (Unity LevelPlay, Unity Ads) and its ad partners</td><td>Rewarded video ads</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity</a></td></tr>
+          <tr><td>Google (Firebase Analytics, Crashlytics, BigQuery)</td><td>Game statistics and crash reports (in the EEA, the UK and Switzerland only with your consent)</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase</a></td></tr>
           <tr><td>Google (AdMob, User Messaging Platform)</td><td>Rewarded video ads and the consent message</td><td><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google</a></td></tr>
         </table>
       </div>
       <p>We do not sell your information ourselves.</p>
 
-      <h2>5. How long we keep it</h2>
-      <p>Data on your device lasts until you uninstall the game. The purchase record on our server is kept for as long as the game runs, so a purchase can't be used twice. Ad partners keep data according to their own policies.</p>
+      <h2>6. How long we keep it</h2>
+      <p>Data on your device lasts until you uninstall the game. The purchase record and your coin and gem balances on our server are kept for as long as the game runs, so a purchase can't be used twice. Analytics data is kept for 14 months, crash reports for 90 days. Ad partners keep data according to their own policies.</p>
 
-      <h2>6. Your rights and deleting your data</h2>
-      <p>Depending on where you live, you may have the right to access, correct or delete your information, or to object to its use. To delete the game's data on your device, uninstall the game. To ask us to delete the purchase record linked to your player ID, or for any other request, email <a href="mailto:support@sappycreations.com">support@sappycreations.com</a>. For data held by Unity, Google, Apple or the ad networks, you can also contact them directly.</p>
+      <h2 id="delete">7. Your rights and deleting your data</h2>
+      <p>Depending on where you live, you may have the right to access, correct or delete your information, or to object to its use. To delete the game's data on your device, uninstall the game. To ask us to delete the server data linked to your player ID (purchase records, balances and analytics data), or for any other request, email <a href="mailto:support@sappycreations.com">support@sappycreations.com</a>. For data held by Unity, Google, Apple or the ad networks, you can also contact them directly.</p>
 
-      <h2>7. Children</h2>
+      <h2>8. Children</h2>
       <p>Pogo Arena is rated for players aged 15 and over and is not designed for children. If you believe a child has given us information, contact us and we will delete what we hold.</p>
 
-      <h2>8. Security</h2>
+      <h2>9. Security</h2>
       <p>Purchases are checked over encrypted connections, and the record on our server holds no names or contact details. No system is perfectly secure, but we keep the information we hold to a minimum.</p>
 
-      <h2>9. Changes to this policy</h2>
+      <h2>10. Changes to this policy</h2>
       <p>If we change this policy, we will update the date at the top of this page. Significant changes will also be mentioned in the game's update notes.</p>
 
-      <h2>10. Contact</h2>
+      <h2>11. Contact</h2>
       <p>Sappy Creations<br>Email: <a href="mailto:support@sappycreations.com">support@sappycreations.com</a></p>
     </main>
 
