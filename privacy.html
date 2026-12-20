@@ -18,6 +18,7 @@
       <a class="brand" href="./">Pogo Arena</a>
       <nav aria-label="Site">
         <a href="./">Home</a>
+        <a href="terms.html">Terms</a>
         <a href="privacy.html" aria-current="page">Privacy</a>
         <a href="support.html">Support</a>
       </nav>
@@ -25,7 +26,7 @@
 
     <main class="doc">
       <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: 17 December 2026</p>
+      <p class="updated">Last updated: 20 December 2026</p>
 
       <p>This policy explains what information the Pogo Arena game ("the game") uses, why, and the choices you have. Pogo Arena is made by Sappy Creations ("we", "us"). If you have any questions, contact us at <a href="mailto:support@sappycreations.com">support@sappycreations.com</a>.</p>
 
@@ -36,6 +37,7 @@
         <li>Your game progress is saved <strong>on your device</strong>, and your coin and gem balances are also kept on our server so they can be checked and restored.</li>
         <li>When you buy something, the game checks the purchase with our server so it can't be faked or used twice.</li>
         <li>Rewarded video ads are shown through <strong>Unity LevelPlay</strong> (with ad networks such as Google AdMob and Unity Ads), only when you choose to watch one. In the EEA, the UK and Switzerland we ask for your consent first. You can turn off personalised ads in the game's Settings (<em>Custom Ads</em>).</li>
+        <li>Matches are played <strong>online</strong> through Unity's matchmaking and relay servers. The other player sees only your rider, your skill rating and your moves in the match, never your name or contact details. Some riders in a match may be computer-controlled.</li>
         <li>The game sends gameplay statistics and crash reports, linked only to a random ID, to <strong>Google Firebase</strong> so we can fix problems and improve the game. In the EEA, the UK and Switzerland this happens only if you agree.</li>
       </ul>
       </section>
@@ -79,12 +81,22 @@
       </ul>
       <p>Firebase does not collect your advertising ID, and we do not use Firebase for advertising. We keep analytics data for 14 months, and a copy of it is stored in Google BigQuery for our own analysis.</p>
 
+      <h2>4a. Online matches</h2>
+      <p>Pogo Arena is played online. To find you a match and play it, the game uses <strong>Unity Lobby</strong> and <strong>Unity Relay</strong> (part of Unity Gaming Services), through servers in Australia. When you search for a match, they handle:</p>
+      <ul>
+        <li>your random player ID (see section 2);</li>
+        <li>the rider and look you chose, and your skill rating, so you are matched with players near your level;</li>
+        <li>your inputs during the match (where you steer and the power-ups you use), sent through the relay to the other player's device so both see the same match;</li>
+        <li>your IP address, which the relay uses to connect you. The relay passes the match between devices, so other players do not see your IP address.</li>
+      </ul>
+      <p>The other player sees your rider, your skill rating and how you play, never your name, email or contact details. At the end of an online match, a report of the match is sent to our server function on Unity Gaming Services so the rewards can be checked before they are paid. To keep waits short, a match may include <strong>computer-controlled riders</strong> alongside real players, and if a player leaves, a computer-controlled rider takes their place.</p>
+
       <h2>5. Who we share information with</h2>
       <div class="table-scroll">
         <table>
           <tr><th>Service</th><th>What for</th><th>Their policy</th></tr>
           <tr><td>Apple and Google</td><td>Payments and receipts</td><td><a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple</a>, <a href="https://policies.google.com/privacy" rel="noopener">Google</a></td></tr>
-          <tr><td>Unity Technologies (Unity Gaming Services)</td><td>Anonymous sign-in and the purchase check</td><td><a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity</a></td></tr>
+          <tr><td>Unity Technologies (Unity Gaming Services)</td><td>Anonymous sign-in, the purchase check, online matchmaking and the match relay (Lobby, Relay), and checking match rewards</td><td><a href="https://unity.com/legal/privacy-policy" rel="noopener">Unity</a></td></tr>
           <tr><td>Unity Technologies (Unity LevelPlay, Unity Ads) and its ad partners</td><td>Rewarded video ads</td><td><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity</a></td></tr>
           <tr><td>Google (Firebase Analytics, Crashlytics, BigQuery)</td><td>Game statistics and crash reports (in the EEA, the UK and Switzerland only with your consent)</td><td><a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase</a></td></tr>
           <tr><td>Google (AdMob, User Messaging Platform)</td><td>Rewarded video ads and the consent message</td><td><a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Google</a></td></tr>
