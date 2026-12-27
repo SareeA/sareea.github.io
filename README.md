@@ -29,3 +29,5 @@ https://sareea.github.io/ (a user site, so `app-ads.txt` sits at the root, where
 - The Play buttons carry `utm_source=website`, so Play Console shows installs that came from here.
 - When Apple approves the game: add an App Store button next to the Play one and change the "Coming soon" line.
 - Giant posters and clips are left out until that power-up is in the game.
+
+After changing `style.css`, `home.css` or `home.js`, change its `?v=` in `index.html` too, or visitors keep the old copy for a while.
