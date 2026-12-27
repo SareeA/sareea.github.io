@@ -4,79 +4,131 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pogo Arena</title>
-  <meta name="description" content="Pogo Arena: a four-player pogo party game for phones by Sappy Creations. Bounce, claim the board and bank your squares.">
+  <meta name="description" content="Pogo Arena is a free pogo brawler for phones. Four riders, one board, ninety seconds. Bounce, battle and bank your squares.">
   <meta name="theme-color" content="#101833">
+  <link rel="canonical" href="https://sareea.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pogo Arena: Bounce. Battle. Win.">
+  <meta property="og:description" content="Four riders, one board, ninety seconds. Free on Google Play.">
+  <meta property="og:url" content="https://sareea.github.io/">
+  <meta property="og:image" content="https://sareea.github.io/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="img/riders/4.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
   <link rel="preload" href="fonts/the-bomb-sound.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
 </head>
-<body>
+<body class="home">
   <div class="wrap">
     <header class="site">
       <a class="brand" href="./">Pogo Arena</a>
       <nav aria-label="Site">
         <a href="./" aria-current="page">Home</a>
+        <a href="terms.html">Terms</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
       </nav>
     </header>
-
-    <main>
-      <section class="hero">
-        <div>
-          <h1>Pogo Arena</h1>
-          <p class="lead">Four riders, one board, ninety seconds. Every bounce claims a square. Bank them before someone steals your trail.</p>
-          <p class="status">Coming soon to Google Play and the App Store</p>
-        </div>
-        <div class="board-wrap" aria-hidden="true">
-          <div class="board">
-        <span class="r" style="--d:3"></span><span class="r" style="--d:4"></span><span class="r" style="--d:5"></span><span></span><span class="b" style="--d:0"></span><span class="b" style="--d:1"></span>
-        <span class="r" style="--d:2"></span><span></span><span></span><span></span><span></span><span class="b" style="--d:2"></span>
-        <span class="r" style="--d:1"></span><span class="r" style="--d:0"></span><span></span><span class="o" style="--d:0"></span><span></span><span class="b" style="--d:3"></span>
-        <span></span><span></span><span></span><span class="o" style="--d:1"></span><span class="o" style="--d:2"></span><span class="b" style="--d:4"></span>
-        <span class="g" style="--d:0"></span><span></span><span></span><span></span><span class="o" style="--d:3"></span><span></span>
-        <span class="g" style="--d:1"></span><span class="g" style="--d:2"></span><span class="g" style="--d:3"></span><span></span><span class="o" style="--d:4"></span><span></span>
-          </div>
-        </div>
-      </section>
-
-      <figure class="shot">
-        <video controls playsinline preload="none" poster="img/trailer-poster.jpg" width="1280" height="720" aria-label="Pogo Arena trailer, 30 seconds">
-          <source src="video/trailer.mp4" type="video/mp4">
-          <a href="video/trailer.mp4">Watch the Pogo Arena trailer</a>
-        </video>
-      </figure>
-      <div class="hazard"></div>
-
-      <section class="block">
-        <h2>How a match works</h2>
-        <ol class="steps">
-          <li><h3>Bounce to claim</h3><p>Your rider never stops bouncing. Every square you land on turns your colour.</p></li>
-          <li><h3>Bank your trail</h3><p>Claimed squares only score once you bank them. Grab a hologram crate before a rival steals them.</p></li>
-          <li><h3>Most squares wins</h3><p>When the clock runs out, the rider with the most banked squares takes the match.</p></li>
-        </ol>
-        <p class="extras"><strong>Power-ups</strong> drop onto the board: rockets, freeze, shields, ghosting and more, two charges each. <strong>Sixty riders</strong> to collect, each with their own speed, attack and defence.</p>
-      </section>
-
-      <section class="block">
-        <h2>Five arenas</h2>
-        <ul class="arenas">
-          <li><img src="img/pogo-circuit.webp" alt="Pogo Circuit" width="360" height="360" loading="lazy"></li>
-          <li><img src="img/neon-bounce.webp" alt="Neon Bounce" width="360" height="360" loading="lazy"></li>
-          <li><img src="img/pogo-blast.webp" alt="Pogo Blast" width="360" height="360" loading="lazy"></li>
-          <li><img src="img/locked-and-loaded.webp" alt="Locked and Loaded" width="360" height="360" loading="lazy"></li>
-          <li><img src="img/laser-leap.webp" alt="Laser Leap" width="360" height="360" loading="lazy"></li>
-        </ul>
-      </section>
-    </main>
   </div>
+
+  <main>
+    <section class="hero">
+      <h1>
+        <picture>
+          <source media="(max-width: 760px)" srcset="img/hero-tall.webp" width="900" height="1125">
+          <img src="img/hero-wide.webp" width="1920" height="1080" alt="Pogo Arena: Bounce. Battle. Win." fetchpriority="high">
+        </picture>
+      </h1>
+      <div class="get">
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dhero"><span>Play free</span><small>on Google Play</small></a>
+        <p>Out now in selected countries. Coming soon to the App Store.</p>
+      </div>
+    </section>
+    <div class="tiles" aria-hidden="true"></div>
+
+    <section class="block wrap">
+      <h2>Watch the trailer</h2>
+      <video class="trailer" controls playsinline preload="none" poster="img/trailer-v3.webp" width="1280" height="720" aria-label="Pogo Arena trailer, 30 seconds">
+        <source src="video/trailer-v3.mp4" type="video/mp4">
+        <a href="video/trailer-v3.mp4">Watch the Pogo Arena trailer</a>
+      </video>
+    </section>
+
+    <section class="block shots" aria-roledescription="carousel" aria-labelledby="shots-h">
+      <div class="wrap"><h2 id="shots-h">See it in action</h2></div>
+      <div class="stage">
+        <ul class="track" tabindex="0" aria-label="Screenshots, scroll sideways">
+          <li class="slide" id="shot-1"><img src="img/shots/1.webp" srcset="img/shots/1-s.webp 760w, img/shots/1.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Bounce. Battle. Win. Four riders fight for squares on the board."></li>
+          <li class="slide" id="shot-2"><img src="img/shots/2.webp" srcset="img/shots/2-s.webp 760w, img/shots/2.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Blast the arena! A mortar bomb goes off on the board." loading="lazy"></li>
+          <li class="slide" id="shot-3"><img src="img/shots/3.webp" srcset="img/shots/3-s.webp 760w, img/shots/3.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Bounce big. Score big! A rider banks 38 squares at once." loading="lazy"></li>
+          <li class="slide" id="shot-4"><img src="img/shots/4.webp" srcset="img/shots/4-s.webp 760w, img/shots/4.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Catch the fever! Fever Time starts with 20 seconds left." loading="lazy"></li>
+          <li class="slide" id="shot-5"><img src="img/shots/5.webp" srcset="img/shots/5-s.webp 760w, img/shots/5.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Freeze the competition! A rival is frozen in ice." loading="lazy"></li>
+          <li class="slide" id="shot-6"><img src="img/shots/6.webp" srcset="img/shots/6-s.webp 760w, img/shots/6.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="4 players. One arena. Online battles." loading="lazy"></li>
+          <li class="slide" id="shot-7"><img src="img/shots/7.webp" srcset="img/shots/7-s.webp 760w, img/shots/7.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Unlock. Upgrade. Unleash. The power-up upgrade screen." loading="lazy"></li>
+          <li class="slide" id="shot-8"><img src="img/shots/8.webp" srcset="img/shots/8-s.webp 760w, img/shots/8.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Find your legend. The rider screen, showing Dragon Drew." loading="lazy"></li>
+        </ul>
+        <button class="arrow prev" type="button" aria-label="Previous screenshot" hidden></button>
+        <button class="arrow next" type="button" aria-label="Next screenshot" hidden></button>
+      </div>
+      <div class="dots"></div>
+    </section>
+
+    <section class="block wrap">
+      <h2>How a match works</h2>
+      <ol class="steps">
+        <li><h3>Bounce to claim</h3><p>Your rider never stops bouncing. Every square you land on turns your colour.</p></li>
+        <li><h3>Bank your trail</h3><p>Claimed squares only score once you bank them. Grab a plus box before a rival steals them.</p></li>
+        <li><h3>Take the crown</h3><p>When ninety seconds run out, the rider with the most banked squares wins.</p></li>
+      </ol>
+    </section>
+
+    <section class="block riders">
+      <div class="wrap duo">
+        <div>
+          <h2>Collect all 60 riders</h2>
+          <p>Crabs, vikings, pumpkins and a kid with a paper bag on their head. Each rider has their own speed, attack and defence. Open card packs to unlock them and level them up.</p>
+        </div>
+        <video class="loop" muted loop playsinline preload="none" poster="img/rider-roll-call.webp" width="1280" height="720" aria-label="Riders Frostbyte Flynn, Ninja Nibbles and Cosmic Casey bounce in"><source src="video/rider-roll-call.mp4" type="video/mp4"></video>
+      </div>
+      <div class="marquee" aria-hidden="true"></div>
+      <noscript><div class="wrap"><img class="poster" src="img/collect-riders.webp" width="800" height="1000" alt="Collect all 60 riders"></div></noscript>
+    </section>
+
+    <section class="block wrap">
+      <h2>Ten wild power-ups</h2>
+      <ul class="powers">
+          <li><img src="img/powers/freeze.webp" alt="" width="300" height="497" loading="lazy"><h3>Freeze</h3><p>Stop a rival cold.</p></li>
+          <li><img src="img/powers/mortar.webp" alt="" width="300" height="497" loading="lazy"><h3>Mortar</h3><p>Lob a bomb a few squares ahead.</p></li>
+          <li><img src="img/powers/magnet.webp" alt="" width="300" height="497" loading="lazy"><h3>Magnet</h3><p>Pull nearby squares to your colour.</p></li>
+          <li><img src="img/powers/lightning.webp" alt="" width="300" height="497" loading="lazy"><h3>Lightning</h3><p>Zap and stun your rivals.</p></li>
+          <li><img src="img/powers/shield.webp" alt="" width="300" height="497" loading="lazy"><h3>Shield</h3><p>Block the next hit.</p></li>
+          <li><img src="img/powers/slam.webp" alt="" width="300" height="497" loading="lazy"><h3>Slam</h3><p>Land hard and knock rivals back.</p></li>
+          <li><img src="img/powers/ghost.webp" alt="" width="300" height="497" loading="lazy"><h3>Ghost</h3><p>Hop straight through other riders.</p></li>
+          <li><img src="img/powers/trap.webp" alt="" width="300" height="497" loading="lazy"><h3>Trap</h3><p>Drop a mine where you land.</p></li>
+          <li><img src="img/powers/splash.webp" alt="" width="300" height="497" loading="lazy"><h3>Splash</h3><p>Claim every square around you.</p></li>
+          <li><img src="img/powers/time.webp" alt="" width="300" height="497" loading="lazy"><h3>Time</h3><p>Add seconds to the clock.</p></li>
+      </ul>
+    </section>
+
+    <section class="block wrap pair">
+      <figure><video class="loop" muted loop playsinline preload="none" poster="img/pack-opening.webp" width="1280" height="720" aria-label="A legendary card pack opens to reveal Dragon Drew"><source src="video/pack-opening.mp4" type="video/mp4"></video><figcaption>Tear open packs to find legendary riders.</figcaption></figure>
+      <figure><img src="img/online-battle.webp" width="1280" height="720" loading="lazy" alt="4-player online battles"><figcaption>Battle online. Some matches include computer-controlled riders to keep waits short.</figcaption></figure>
+    </section>
+
+    <section class="block wrap last">
+      <video class="loop" muted loop playsinline preload="none" poster="img/animated-banner.webp" width="1280" height="426" aria-label="Pogo Arena: Bounce. Battle. Win."><source src="video/animated-banner.mp4" type="video/mp4"></video>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dfooter"><span>Play free</span><small>on Google Play</small></a>
+    </section>
+  </main>
 
   <footer class="site">
     <div class="wrap">
       <p>&copy; 2026 Sappy Creations</p>
-      <p><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:support@sappycreations.com">support@sappycreations.com</a></p>
+      <p><a href="terms.html">Terms</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:support@sappycreations.com">support@sappycreations.com</a></p>
     </div>
   </footer>
 </body>

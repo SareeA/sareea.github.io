@@ -21,3 +21,11 @@ https://sareea.github.io/ (a user site, so `app-ads.txt` sits at the root, where
 - Paste LevelPlay's app-ads.txt lines and the AdMob publisher line into `app-ads.txt` and push.
 - The game's Settings buttons: `SettingsView.PrivacyUrl` = `https://sareea.github.io/privacy.html`, `SupportUrl` = `https://sareea.github.io/support.html`.
 - Store listings: privacy policy URL `https://sareea.github.io/privacy.html`; developer website `https://sareea.github.io/` (the one ad networks check for app-ads.txt).
+
+## Home page
+
+- `index.html`, `home.css`, `home.js`: no libraries, no build step. `style.css` is shared with the policy and support pages.
+- Screenshots: `img/shots/N.webp` (1400 px) and `N-s.webp` (760 px), made from Marketing/Screenshots/Publish/iPhone.
+- The Play buttons carry `utm_source=website`, so Play Console shows installs that came from here.
+- When Apple approves the game: add an App Store button next to the Play one and change the "Coming soon" line.
+- Giant posters and clips are left out until that power-up is in the game.
