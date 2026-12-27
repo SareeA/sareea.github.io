@@ -93,13 +93,13 @@ const powers = [
   ['ghost', 'Ghost', 'Hop straight through other riders.'], ['trap', 'Trap', 'Drop a mine where you land.'], ['splash', 'Splash', 'Claim every square around you.'],
   ['time', 'Time', 'Add seconds to the clock.'],
 ].map(([id, name, line]) => ({ id, name, line }));
-const screen = $('.phone video'); let onScreen = false;
+const screen = $('.powers .phone video'); let onScreen = false;
 if (still) screen.controls = true;
 picker($('.powers'), powers, p => `<img src="img/powers/${p.id}.webp" alt="" loading="lazy">`, p => {
   screen.poster = `video/powers/${p.id}.webp`; screen.src = `video/powers/${p.id}.mp4`; screen.setAttribute('aria-label', `${p.name} in a match`);
   if (onScreen && !still) screen.play().catch(() => {});
 });
-new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; if (still) return; onScreen ? screen.play().catch(() => {}) : screen.pause(); }, { threshold: 0.2 }).observe($('.phone'));
+new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; if (still) return; onScreen ? screen.play().catch(() => {}) : screen.pause(); }, { threshold: 0.2 }).observe($('.powers .phone'));
 
 // Slider
 const track = $('.track'), slides = $$('.slide'), dots = $('.dots'), prev = $('.prev'), next = $('.next');
@@ -136,13 +136,10 @@ if (!still) {
     box.addEventListener(ev, () => { watch.disconnect(); clearInterval(timer); }, { once: true, passive: true });
 }
 
-// The small bar shows between the opening and the last section, which have their own buttons.
-const bar = $('.bar'), ends = new Set([$('.hero')]);
-const ob = new IntersectionObserver(es => {
-  es.forEach(e => e.isIntersecting ? ends.add(e.target) : ends.delete(e.target));
-  bar.classList.toggle('show', !ends.size); bar.inert = !!ends.size;
-}, { threshold: 0.12 });
-ob.observe($('.hero')); ob.observe($('.finale'));
+// The bar's Play button is there from the start on a computer; its logo waits until the big one has gone.
+const bar = $('.bar');
+new IntersectionObserver(([e]) => bar.classList.toggle('top', e.isIntersecting), { threshold: 0.35 }).observe($('.hero'));
+new IntersectionObserver(([e]) => { bar.classList.toggle('show', !e.isIntersecting); bar.inert = e.isIntersecting; }, { threshold: 0.3 }).observe($('.finale'));
 
 // Clips play only while on screen; headlines and characters come in once.
 if (!still) {
@@ -153,4 +150,10 @@ if (!still) {
     if (isIntersecting) { target.classList.add('in'); enter.unobserve(target); }
   }), { rootMargin: '0px 0px -12% 0px' });
   $$('.punch, .slide-in').forEach(el => enter.observe(el));
-} else $$('.clip').forEach(v => { v.controls = true; });
+} else $$('.phone .loop').forEach(v => { v.controls = true; });
+
+// Trailer in a pop-up
+const film = $('dialog'), reel = $('video', film);
+$('#watch').onclick = () => { film.showModal(); reel.play().catch(() => {}); };
+film.addEventListener('close', () => reel.pause());
+film.addEventListener('click', e => { if (e.target === film) film.close(); });

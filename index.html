@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pogo Arena: Bounce. Battle. Win.</title>
   <meta name="description" content="Pogo Arena is a free pogo brawler for phones. Four riders, one board, ninety seconds. Bounce, battle and bank your squares.">
-  <meta name="theme-color" content="#101833">
+  <meta name="theme-color" content="#8318f5">
   <link rel="canonical" href="https://sareea.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pogo Arena: Bounce. Battle. Win.">
@@ -14,76 +14,80 @@
   <meta property="og:image" content="https://sareea.github.io/img/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="img/riders/4.webp" type="image/webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
   <link rel="preload" href="fonts/the-bomb-sound.woff" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="home.css">
   <script src="home.js" defer></script>
 </head>
 <body class="home">
-  <div class="bar" inert>
+  <div class="bar show top">
     <a href="#top" aria-label="Back to the top"><img src="img/pogo-arena-logo.webp" width="900" height="317" alt="Pogo Arena"></a>
-    <a class="play" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dbar"><span>Play free</span><small>on Google Play</small></a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dbar"><span>Play free<small>on Google Play</small></span></a>
   </div>
 
   <main id="top">
     <section class="hero">
       <picture>
         <source media="(max-width: 760px)" srcset="img/hero-s.webp">
-        <img class="back" src="img/hero.webp" alt="" fetchpriority="high">
+        <img class="fill" src="img/hero.webp" alt="" fetchpriority="high">
       </picture>
-      <video class="back loop" muted loop playsinline preload="none" aria-hidden="true">
+      <video class="fill loop" muted loop playsinline preload="none" aria-hidden="true">
         <source media="(max-width: 760px)" src="video/hero-s.mp4" type="video/mp4">
         <source src="video/hero.mp4" type="video/mp4">
       </video>
-      <div class="front">
-        <h1><img src="img/pogo-arena-logo.webp" width="900" height="317" alt="Pogo Arena" fetchpriority="high"></h1>
-        <a class="play" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dhero"><span>Play free</span><small>on Google Play</small></a>
-        <p>Out now in selected countries. Coming soon to the App Store.</p>
-      </div>
+      <h1><img src="img/pogo-arena-logo.webp" width="900" height="317" alt="Pogo Arena" fetchpriority="high"></h1>
     </section>
 
-    <section class="block intro">
+    <section class="block lilac">
       <div class="wrap duo">
-        <div>
-          <h2><span class="punch">Bounce. Battle.</span> <span class="punch tilt">Win.</span></h2>
-          <p>Every square you land on turns your colour. Bank it before a rival steals it. When ninety seconds run out, the most squares wins.</p>
-          <p class="small">Four riders, online. Some matches include computer-controlled riders to keep waits short.</p>
+        <div class="center">
+          <h2><span class="punch">Play now</span></h2>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dhero"><span>Play free<small>on Google Play</small></span></a>
+          <p>Bounce. Battle. Win. Four riders, one board, ninety seconds of mayhem.</p>
+          <p class="small">Out now in selected countries. Coming soon to the App Store.</p>
         </div>
         <div class="trio slide-in" aria-hidden="true"><div class="hop1"><img src="img/pose/35.webp" width="493" height="863" alt="" loading="lazy"></div><div class="hop2"><img src="img/pose/46.webp" width="547" height="900" alt="" loading="lazy"></div><div class="hop3"><img src="img/pose/45.webp" width="492" height="823" alt="" loading="lazy"></div></div>
       </div>
     </section>
 
-    <section class="block picker riders" aria-label="Riders">
+    <section class="block magenta match">
       <div class="wrap">
-        <h2><span class="punch">Pick your</span> <span class="punch tilt">rider</span></h2>
-        <p>There are 60 to collect. Here are 12 of them.</p>
+        <h2><span class="punch">Claim squares</span> <span class="punch tilt">steal theirs</span></h2>
+        <p>Bank your colour before a rival takes it. Most squares wins.</p>
+      </div>
+      <div class="scene">
+        <div class="phone slide-in left"><video class="loop" muted loop playsinline preload="none" poster="img/match.webp" width="960" height="540" aria-label="A match seen on a phone"><source src="video/match.mp4" type="video/mp4"></video></div>
+        <div class="trio slide-in" aria-hidden="true"><div class="hop3"><img src="img/pose/38.webp" width="425" height="812" alt="" loading="lazy"></div><div class="hop1"><img src="img/pose/8.webp" width="456" height="900" alt="" loading="lazy"></div><div class="hop2"><img src="img/pose/26.webp" width="515" height="697" alt="" loading="lazy"></div></div>
+      </div>
+      <p class="small wrap">Some matches include computer-controlled riders to keep waits short.</p>
+    </section>
+
+    <section class="block violet picker riders" aria-label="Riders">
+      <div class="wrap">
+        <h2><span class="punch">Collect all</span> <span class="punch tilt">60 riders</span></h2>
+        <p>Pick one to see what they can do.</p>
       </div>
       <div class="spot"><div class="rays"></div><div class="burst" aria-hidden="true"></div><img class="mover" src="img/moves/46-still.webp" width="430" height="480" alt=""></div>
       <div class="strip"></div>
-      <div class="say"><button class="nav back" type="button" aria-label="Previous rider"></button><div aria-live="polite"><h3></h3><b></b><p></p></div><button class="nav on" type="button" aria-label="Next rider"></button></div>
-      <div class="marquee" aria-hidden="true"></div>
+      <div class="say"><button class="btn nav back" type="button" aria-label="Previous rider"></button><div aria-live="polite"><h3></h3><b class="tilt"></b><p></p></div><button class="btn nav on" type="button" aria-label="Next rider"></button></div>
     </section>
 
-    <section class="block picker powers" aria-label="Power-ups">
-      <div class="wrap">
-        <h2><span class="punch">Ten wild</span> <span class="punch tilt">power-ups</span></h2>
-      </div>
+    <section class="block gold picker powers" aria-label="Power-ups">
+      <div class="wrap"><h2><span class="punch">Ten wild</span> <span class="punch tilt">power-ups</span></h2></div>
       <div class="phone slide-in left"><video muted loop playsinline preload="none" poster="video/powers/slam.webp" width="960" height="540"></video></div>
       <div class="strip"></div>
-      <div class="say"><button class="nav back" type="button" aria-label="Previous power-up"></button><div aria-live="polite"><h3></h3><p></p></div><button class="nav on" type="button" aria-label="Next power-up"></button></div>
+      <div class="say"><button class="btn nav back" type="button" aria-label="Previous power-up"></button><div aria-live="polite"><h3></h3><p></p></div><button class="btn nav on" type="button" aria-label="Next power-up"></button></div>
     </section>
 
     <section class="block film">
+      <video class="fill loop" muted loop playsinline preload="none" poster="img/action.webp" aria-hidden="true"><source src="video/action.mp4" type="video/mp4"></video>
       <div class="wrap">
         <h2><span class="punch">Watch the</span> <span class="punch tilt">trailer</span></h2>
-        <video class="trailer" controls playsinline preload="none" poster="img/trailer-v3.webp" width="1280" height="720" aria-label="Pogo Arena trailer, 30 seconds"><source src="video/trailer-v3.mp4" type="video/mp4"></video>
+        <button class="btn" id="watch" type="button"><span>Watch now</span></button>
       </div>
     </section>
 
-    <section class="block shots" aria-roledescription="carousel" aria-label="Screenshots">
+    <section class="block plum shots" aria-roledescription="carousel" aria-label="Screenshots">
       <div class="wrap"><h2><span class="punch">See it</span> <span class="punch tilt">in action</span></h2></div>
       <div class="slider">
         <ul class="track" tabindex="0" aria-label="Screenshots, scroll sideways">
@@ -96,32 +100,36 @@
           <li class="slide" id="shot-7"><img src="img/shots/7.webp" srcset="img/shots/7-s.webp 760w, img/shots/7.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Unlock. Upgrade. Unleash. The power-up upgrade screen." loading="lazy"></li>
           <li class="slide" id="shot-8"><img src="img/shots/8.webp" srcset="img/shots/8-s.webp 760w, img/shots/8.webp 1400w" sizes="(max-width: 760px) 86vw, 900px" width="1400" height="644" alt="Find your legend. The rider screen, showing Dragon Drew." loading="lazy"></li>
         </ul>
-        <button class="arrow prev" type="button" aria-label="Previous screenshot" hidden></button>
-        <button class="arrow next" type="button" aria-label="Next screenshot" hidden></button>
+        <button class="btn nav back prev" type="button" aria-label="Previous screenshot" hidden></button>
+        <button class="btn nav on next" type="button" aria-label="Next screenshot" hidden></button>
       </div>
       <div class="dots"></div>
     </section>
 
-    <section class="block packs">
-      <div class="wrap duo">
-        <video class="loop clip slide-in left" muted loop playsinline preload="none" poster="img/pack-opening.webp" width="1280" height="720" aria-label="A legendary card pack opens to reveal Dragon Drew"><source src="video/pack-opening.mp4" type="video/mp4"></video>
-        <div>
-          <h2><span class="punch">Tear open</span> <span class="punch tilt">card packs</span></h2>
-          <p>Collect a rider's cards to unlock them, then keep collecting to level them up.</p>
-        </div>
+    <section class="block magenta packs">
+      <div class="wrap">
+        <h2><span class="punch">Tear open</span> <span class="punch tilt">card packs</span></h2>
+        <p>Collect a rider's cards to unlock them, then level them up.</p>
+        <div class="phone slide-in left"><video class="loop" muted loop playsinline preload="none" poster="img/pack-opening.webp" width="1280" height="720" aria-label="A legendary card pack opens to reveal Dragon Drew"><source src="video/pack-opening.mp4" type="video/mp4"></video></div>
       </div>
+      <div class="marquee" aria-hidden="true"></div>
     </section>
 
-    <section class="block finale">
-      <div class="sky" aria-hidden="true"><div class="rays"></div></div>
+    <section class="block violet finale">
+      <div class="rays" aria-hidden="true"></div>
       <div class="side one hop1"><img src="img/pose/2.webp" width="602" height="900" alt="" loading="lazy"></div><div class="side two hop2"><img src="img/pose/60.webp" width="508" height="797" alt="" loading="lazy"></div>
       <div class="wrap">
-        <h2><span class="punch">Your turn</span> <span class="punch tilt">to bounce</span></h2>
-        <a class="play" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dfooter"><span>Play free</span><small>on Google Play</small></a>
-        <p>Free to play. Offers in-app purchases.</p>
+        <h2><span class="punch mid">It's your</span> <span class="punch tilt big">turn</span> <span class="punch mid">to bounce</span></h2>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.sappycreations.pogoarena&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dreferral%26utm_campaign%3Dfooter"><span>Play free<small>on Google Play</small></span></a>
+        <p class="small">Free to play. Offers in-app purchases.</p>
       </div>
     </section>
   </main>
+
+  <dialog aria-label="Pogo Arena trailer">
+    <form method="dialog"><button class="btn shut" aria-label="Close the trailer"><span>Close</span></button></form>
+    <video controls playsinline preload="none" poster="img/trailer-v3.webp" width="1280" height="720"><source src="video/trailer-v3.mp4" type="video/mp4"></video>
+  </dialog>
 
   <footer class="site">
     <div class="wrap">
