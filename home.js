@@ -31,18 +31,18 @@ function picker(box, items, face, show) {
 
 // Riders. Each move is a see-through animated picture, fetched only when that rider is picked.
 const riders = [
-  [2, 'Crabby Cora', 'Common', 'Wears a live crab and a scowl. Only the crab is scary.'],
-  [45, 'Ninja Nibbles', 'Epic', 'The least stealthy ninja around. You can hear her ears flapping.'],
-  [26, 'Froggy Frankie', 'Rare', 'Treats every match like an Olympic leap-frog final.'],
-  [60, 'Penguin Pebble', 'Legendary', 'Waddles on land. Pure grace in mid-air.'],
-  [8, 'Television Toby', 'Common', 'Live from his own head. Expect technical difficulties.'],
-  [46, 'Dragon Drew', 'Legendary', 'Roars a tiny dragon roar after every basic jump.'],
-  [35, 'Frostbyte Flynn', 'Epic', 'All attitude, and no regard for landing zones.'],
-  [11, 'Pumpkin Patch', 'Rare', 'Tries an evil laugh mid-jump. Chokes on the dust.'],
-  [56, 'Bunny Bonnie', 'Legendary', 'Twitches her nose, then stomps your score.'],
-  [5, 'Paperbag Pip', 'Common', "Proof you don't need a face to be a menace."],
-  [38, 'Cosmic Casey', 'Epic', 'Nobody knows who is under the helmet.'],
-  [23, 'King Kieran', 'Rare', 'Would like everyone to bow. Everyone is mid-air.'],
+  [2, 'Clawdia', 'Common', 'Wears a live crab and a scowl. Only the crab is scary.'],
+  [45, 'Shuriken', 'Epic', 'The least stealthy ninja around. You can hear her ears flapping.'],
+  [26, 'Croak', 'Rare', 'Treats every match like an Olympic leap-frog final.'],
+  [60, 'Pebble', 'Legendary', 'Waddles on land. Pure grace in mid-air.'],
+  [8, 'Static', 'Common', 'Live from his own head. Expect technical difficulties.'],
+  [46, 'Ignis', 'Legendary', 'Roars a tiny dragon roar after every basic jump.'],
+  [35, 'Flynn', 'Epic', 'All attitude, and no regard for landing zones.'],
+  [11, 'Patch', 'Rare', 'Tries an evil laugh mid-jump. Chokes on the dust.'],
+  [56, 'Hop', 'Legendary', 'Twitches her nose, then stomps your score.'],
+  [5, 'Boxhead', 'Common', "Proof you don't need a face to be a menace."],
+  [38, 'Nova', 'Epic', 'Nobody knows who is under the helmet.'],
+  [23, 'Kieran', 'Rare', 'Would like everyone to bow. Everyone is mid-air.'],
 ].map(([id, name, tier, line]) => ({ id, name, tier, line }));
 const mover = $('.mover'), spot = $('.spot'), ridersBox = $('.riders'), moves = {};
 let turn = 0, seen = false, shown = riders[5], url;
